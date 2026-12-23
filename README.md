@@ -17,7 +17,7 @@ The firmware is a reconstruction of my earlier IoT-based smart dustbin project. 
 
 ## Wiring diagram
 
-<img width="1309" height="858" alt="Screenshot 2025-11-26 012127" src="https://github.com/user-attachments/assets/6eb3b299-f304-4921-8bb0-3656980ac2f8" />
+<img width="1200" height="800" alt="wiring-diagram" src="https://github.com/user-attachments/assets/1661b4a4-c97d-4d39-9f80-27de11a609a2" />
 
 
 | Component | Pin | Connection |
