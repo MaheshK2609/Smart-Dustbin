@@ -82,6 +82,14 @@ This reconstructed firmware still needs a real ESP8266 compile/upload and hardwa
 - Wiring diagram: included above.
 - Source code: included as an Arduino sketch.
 
+## Results
+<img width="1303" height="862" alt="Screenshot 2025-11-26 011957" src="https://github.com/user-attachments/assets/a6b444a7-9c45-4006-8bdc-4b792280cb75" />
+
+<img width="1306" height="855" alt="Screenshot 2025-11-26 012106" src="https://github.com/user-attachments/assets/df60ad53-e35b-426c-8511-d324b323fceb" />
+
+<img width="1309" height="858" alt="Screenshot 2025-11-26 012127" src="https://github.com/user-attachments/assets/00c4e901-62f3-4180-8c26-1b59d6602865" />
+
+
 ## Repository layout
 
 ```text
